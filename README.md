@@ -19,3 +19,11 @@ LeetCode-Solutions/
 
 
 Profile:jameelfaiz
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Database
+|  |
+| ------- |
+| [0577-employee-bonus](https://github.com/jameelfaiz/Leetcode-Submission/tree/master/0577-employee-bonus) |
+<!---LeetCode Topics End-->
