@@ -15,8 +15,7 @@ LeetCode-Solutions/
 │
 ├── Easy/
 ├── Medium/
-├── Hard/
-└── README.md
+└── Hard
 
 
 Profile:jameelfaiz
