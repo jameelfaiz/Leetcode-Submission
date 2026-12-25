@@ -26,4 +26,8 @@ Profile:jameelfaiz
 |  |
 | ------- |
 | [0577-employee-bonus](https://github.com/jameelfaiz/Leetcode-Submission/tree/master/0577-employee-bonus) |
+## Math
+|  |
+| ------- |
+| [0009-palindrome-number](https://github.com/jameelfaiz/Leetcode-Submission/tree/master/0009-palindrome-number) |
 <!---LeetCode Topics End-->
