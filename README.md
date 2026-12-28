@@ -31,6 +31,7 @@ Profile:jameelfaiz
 | ------- |
 | [0009-palindrome-number](https://github.com/jameelfaiz/Leetcode-Submission/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/jameelfaiz/Leetcode-Submission/tree/master/0013-roman-to-integer) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/jameelfaiz/Leetcode-Submission/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Hash Table
 |  |
 | ------- |
@@ -43,6 +44,7 @@ Profile:jameelfaiz
 ## Array
 |  |
 | ------- |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/jameelfaiz/Leetcode-Submission/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/jameelfaiz/Leetcode-Submission/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/jameelfaiz/Leetcode-Submission/tree/master/1672-richest-customer-wealth) |
 | [1929-concatenation-of-array](https://github.com/jameelfaiz/Leetcode-Submission/tree/master/1929-concatenation-of-array) |
