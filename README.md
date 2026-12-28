@@ -32,6 +32,7 @@ Profile:jameelfaiz
 | [0009-palindrome-number](https://github.com/jameelfaiz/Leetcode-Submission/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/jameelfaiz/Leetcode-Submission/tree/master/0013-roman-to-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/jameelfaiz/Leetcode-Submission/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/jameelfaiz/Leetcode-Submission/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Hash Table
 |  |
 | ------- |
@@ -60,4 +61,8 @@ Profile:jameelfaiz
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/jameelfaiz/Leetcode-Submission/tree/master/1672-richest-customer-wealth) |
+## Bit Manipulation
+|  |
+| ------- |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/jameelfaiz/Leetcode-Submission/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 <!---LeetCode Topics End-->
