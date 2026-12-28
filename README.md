@@ -40,4 +40,12 @@ Profile:jameelfaiz
 | ------- |
 | [0013-roman-to-integer](https://github.com/jameelfaiz/Leetcode-Submission/tree/master/0013-roman-to-integer) |
 | [0058-length-of-last-word](https://github.com/jameelfaiz/Leetcode-Submission/tree/master/0058-length-of-last-word) |
+## Array
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/jameelfaiz/Leetcode-Submission/tree/master/1480-running-sum-of-1d-array) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/jameelfaiz/Leetcode-Submission/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
